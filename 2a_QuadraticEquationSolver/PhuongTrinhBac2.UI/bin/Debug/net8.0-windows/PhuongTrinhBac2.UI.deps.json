@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PhuongTrinhBac2.UI/1.0.0": {
+        "dependencies": {
+          "PhuongTrinhBac2.Logic": "1.0.0"
+        },
+        "runtime": {
+          "PhuongTrinhBac2.UI.dll": {}
+        }
+      },
+      "PhuongTrinhBac2.Logic/1.0.0": {
+        "runtime": {
+          "PhuongTrinhBac2.Logic.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PhuongTrinhBac2.UI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PhuongTrinhBac2.Logic/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

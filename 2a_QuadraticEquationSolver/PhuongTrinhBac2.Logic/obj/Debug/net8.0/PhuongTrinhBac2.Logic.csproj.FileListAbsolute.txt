@@ -1,0 +1,11 @@
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\bin\Debug\net8.0\PhuongTrinhBac2.Logic.deps.json
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\bin\Debug\net8.0\PhuongTrinhBac2.Logic.dll
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\bin\Debug\net8.0\PhuongTrinhBac2.Logic.pdb
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\obj\Debug\net8.0\PhuongTrinhBac2.Logic.GeneratedMSBuildEditorConfig.editorconfig
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\obj\Debug\net8.0\PhuongTrinhBac2.Logic.AssemblyInfoInputs.cache
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\obj\Debug\net8.0\PhuongTrinhBac2.Logic.AssemblyInfo.cs
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\obj\Debug\net8.0\PhuongTrinhBac2.Logic.csproj.CoreCompileInputs.cache
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\obj\Debug\net8.0\PhuongTrinhBac2.Logic.dll
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\obj\Debug\net8.0\refint\PhuongTrinhBac2.Logic.dll
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\obj\Debug\net8.0\PhuongTrinhBac2.Logic.pdb
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\QuadraticEquationSolver\PhuongTrinhBac2.Logic\obj\Debug\net8.0\ref\PhuongTrinhBac2.Logic.dll

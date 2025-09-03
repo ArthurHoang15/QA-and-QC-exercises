@@ -1,0 +1,12 @@
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\bin\Debug\net8.0\OrderSystem.Core.deps.json
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\bin\Debug\net8.0\OrderSystem.Core.dll
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\bin\Debug\net8.0\OrderSystem.Core.pdb
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\obj\Debug\net8.0\OrderSystem.Core.csproj.AssemblyReference.cache
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\obj\Debug\net8.0\OrderSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\obj\Debug\net8.0\OrderSystem.Core.AssemblyInfoInputs.cache
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\obj\Debug\net8.0\OrderSystem.Core.AssemblyInfo.cs
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\obj\Debug\net8.0\OrderSystem.Core.csproj.CoreCompileInputs.cache
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\obj\Debug\net8.0\OrderSystem.Core.dll
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\obj\Debug\net8.0\refint\OrderSystem.Core.dll
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\obj\Debug\net8.0\OrderSystem.Core.pdb
+D:\Anh Quân\A new journey UEH\HK5 - HKC2025\QA & QC\OrderSystem\OrderSystem.Core\obj\Debug\net8.0\ref\OrderSystem.Core.dll
